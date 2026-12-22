@@ -6,7 +6,7 @@ come from a GPT model if you set a key, or a local model through Ollama.
 
 ## Results
 
-Measured on 540 pages of lecture slides (10 files) with hand-labelled questions. Settings were
+Measured on 540 pages of lecture slides (10 files) with labelled questions. Settings were
 chosen on 29 practice questions; the numbers below are from 56 other questions.
 
 | Search setup | Right page first | Right page in top 4 | MRR | Median time |
