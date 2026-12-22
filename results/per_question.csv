@@ -1,0 +1,57 @@
+question,rank_faiss (0 = not in top 4),rank_bm25 (0 = not in top 4),rank_hybrid (0 = not in top 4),rank_rerank (0 = not in top 4)
+When does choosing one project stop you from taking another one?,1,0,1,1
+Which project appraisal methods take the time value of money into account and which do not?,0,0,0,4
+How is cash flow after tax worked out from profit and depreciation?,0,0,0,0
+How many years does it take to recover the outlay once future cash flows are discounted?,4,0,2,0
+At what moment is a sale recorded if the money has not arrived yet?,0,0,0,0
+Why is every transaction written down in two places?,1,2,1,1
+How do sales made on credit appear among the assets?,1,1,1,1
+"If a yearly insurance premium is paid in December, how much counts as this year's expense?",1,2,1,1
+Why can a profitable business still be short of money?,0,2,3,4
+Why do we start from net income and adjust it to get cash from operations?,1,0,4,1
+What is it called when each line is expressed as a percentage of revenue or total assets?,2,1,1,1
+What are the broad families of financial ratios?,1,1,1,1
+Which method breaks return on equity into separate drivers?,1,1,1,1
+How can two companies with identical return on equity be very different businesses?,1,0,4,2
+What do we call tax that is owed for this period but paid later?,1,1,1,1
+Which stages does a person go through before a message changes their mind?,0,0,0,3
+Is scaring people more always better for changing their attitude?,1,0,0,0
+"Which images are often used to represent climate change, and what was studied about them?",3,0,0,2
+How could views about the LGBTQ community be shifted after the court ruling?,1,1,1,1
+How do people work out what they believe by watching what they did earlier?,0,0,1,2
+What three components make up an attitude?,1,0,1,1
+Can you pick up an opinion without ever being aware you are learning it?,0,2,1,1
+Which function of attitudes is about gaining rewards and avoiding punishment?,1,2,1,1
+How do attitudes shield a person from unpleasant truths about themselves?,0,0,0,0
+What makes some attitudes come to mind faster and guide action more?,0,0,0,0
+What uncomfortable state arises when your actions contradict your beliefs?,1,2,1,3
+How do unhappy couples explain each other's good and bad acts?,1,0,2,1
+Why do some people blame a survivor for what was done to them?,1,1,1,1
+What are the weaknesses of the theory that we infer traits from intentional acts?,1,1,1,1
+"If a manager shouts at only one employee, what kind of explanation do we give?",0,0,0,0
+Why do we give less credit to a motive when another explanation is also available?,1,2,1,2
+Why do we assume most others agree with us?,2,0,0,2
+How can a person have several selves and still feel like one consistent person?,1,1,1,1
+What is the difference between automatic and deliberate self evaluation?,4,1,1,1
+What effects does affirming your values have on stress?,1,0,3,1
+Which theory links gaps between who we are and who we should be to different emotions?,1,1,1,1
+What tactic is being used when someone tries to make others feel sorry for them?,4,0,0,2
+How is proxy attendance caught in this course?,2,1,1,1
+What explanation was offered for the abuse committed by soldiers at the prison?,3,1,1,1
+What is the tendency to overlook how much circumstances drive what people do?,0,0,1,3
+What holds members of a group together?,3,0,3,1
+What are the stages a person passes through while belonging to a group?,4,0,0,2
+Why does a team often produce less than the sum of its members' abilities?,1,3,1,1
+When do people stop slacking off in shared tasks?,0,0,0,0
+Which experiment used an illusion of a moving light to study how norms form?,1,2,1,1
+In what ways are the line judging conformity studies limited?,3,0,0,0
+Do men and women still differ in conformity once topic familiarity is accounted for?,1,1,1,1
+What doubts have researchers raised about the electric shock experiments?,1,0,3,1
+How does being anonymous affect behaviour according to the social identity account?,2,1,1,1
+Why is a small group that never wavers able to change the majority?,1,0,2,3
+How does the space of a painting differ from ordinary physical space?,2,1,2,1
+Why is the handle of a vase special according to Simmel?,2,1,1,1
+Are worries about touchscreens really a new phenomenon?,1,1,1,1
+What does a flat screen do to the link between hand and device?,1,1,1,1
+What is the trance like state that gamblers describe?,1,2,1,1
+How do digital machines differ from industrial ones in matching a worker's rhythm?,1,1,1,1

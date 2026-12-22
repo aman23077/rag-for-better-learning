@@ -1,0 +1,1164 @@
+[
+ {
+  "question": "Why are long term investment decisions so important for a company?",
+  "gold": [
+   [
+    "lecture_capital_budgeting_1.pdf",
+    3
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "When does choosing one project stop you from taking another one?",
+  "gold": [
+   [
+    "lecture_capital_budgeting_1.pdf",
+    8
+   ],
+   [
+    "lecture_capital_budgeting_1.pdf",
+    9
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Which project appraisal methods take the time value of money into account and which do not?",
+  "gold": [
+   [
+    "lecture_capital_budgeting_1.pdf",
+    11
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How do you decide whether to accept a project using the accounting rate of return?",
+  "gold": [
+   [
+    "lecture_capital_budgeting_1.pdf",
+    14
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How is cash flow after tax worked out from profit and depreciation?",
+  "gold": [
+   [
+    "lecture_capital_budgeting_1.pdf",
+    17
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How many years does it take to recover the outlay once future cash flows are discounted?",
+  "gold": [
+   [
+    "lecture_capital_budgeting_1.pdf",
+    21
+   ],
+   [
+    "lecture_capital_budgeting_1.pdf",
+    20
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "What does the ratio of present value of inflows to outflows tell you?",
+  "gold": [
+   [
+    "lecture_capital_budgeting_1.pdf",
+    24
+   ],
+   [
+    "lecture_capital_budgeting_1.pdf",
+    25
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "At what moment is a sale recorded if the money has not arrived yet?",
+  "gold": [
+   [
+    "lecture_financial_statement_analysis_1.pdf",
+    7
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Why is every transaction written down in two places?",
+  "gold": [
+   [
+    "lecture_financial_statement_analysis_1.pdf",
+    15
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "What happens to cash and equipment when the firm purchases a machine?",
+  "gold": [
+   [
+    "lecture_financial_statement_analysis_1.pdf",
+    21
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How do sales made on credit appear among the assets?",
+  "gold": [
+   [
+    "lecture_financial_statement_analysis_1.pdf",
+    28
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "If a yearly insurance premium is paid in December, how much counts as this year's expense?",
+  "gold": [
+   [
+    "lecture_financial_statement_analysis_1.pdf",
+    35
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How is the yearly depreciation charge calculated using salvage value?",
+  "gold": [
+   [
+    "lecture_financial_statement_analysis_1.pdf",
+    41
+   ],
+   [
+    "lecture_financial_statement_analysis_1.pdf",
+    40
+   ],
+   [
+    "lecture_financial_statement_analysis_1.pdf",
+    42
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "Why can a profitable business still be short of money?",
+  "gold": [
+   [
+    "lecture_financial_statement_analysis_1.pdf",
+    47
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Why do we start from net income and adjust it to get cash from operations?",
+  "gold": [
+   [
+    "lecture_financial_statement_analysis_1.pdf",
+    53
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Does an increase in an asset show up as money coming in or going out?",
+  "gold": [
+   [
+    "lecture_financial_statement_analysis_1.pdf",
+    65
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "What is it called when each line is expressed as a percentage of revenue or total assets?",
+  "gold": [
+   [
+    "lecture_financial_statement_analysis_2.pdf",
+    6
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "What are the broad families of financial ratios?",
+  "gold": [
+   [
+    "lecture_financial_statement_analysis_2.pdf",
+    12
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How is the total debt ratio computed?",
+  "gold": [
+   [
+    "lecture_financial_statement_analysis_2.pdf",
+    17
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "Which method breaks return on equity into separate drivers?",
+  "gold": [
+   [
+    "lecture_financial_statement_analysis_2.pdf",
+    21
+   ],
+   [
+    "lecture_financial_statement_analysis_2.pdf",
+    22
+   ],
+   [
+    "lecture_financial_statement_analysis_2.pdf",
+    23
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How can two companies with identical return on equity be very different businesses?",
+  "gold": [
+   [
+    "lecture_financial_statement_analysis_2.pdf",
+    24
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How does the choice between FIFO and LIFO change the tax a company pays?",
+  "gold": [
+   [
+    "lecture_financial_statement_analysis_2.pdf",
+    27
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "What do we call tax that is owed for this period but paid later?",
+  "gold": [
+   [
+    "lecture_financial_statement_analysis_2.pdf",
+    32
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Which stages does a person go through before a message changes their mind?",
+  "gold": [
+   [
+    "Persuasion and Attitude Change (1).pdf",
+    3
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Why might watching a classmate get praised change how you behave?",
+  "gold": [
+   [
+    "Persuasion and Attitude Change (1).pdf",
+    6
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "Is scaring people more always better for changing their attitude?",
+  "gold": [
+   [
+    "Persuasion and Attitude Change (1).pdf",
+    11
+   ],
+   [
+    "Persuasion and Attitude Change (1).pdf",
+    10
+   ],
+   [
+    "Persuasion and Attitude Change (1).pdf",
+    12
+   ],
+   [
+    "Persuasion and Attitude Change (1).pdf",
+    19
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Which images are often used to represent climate change, and what was studied about them?",
+  "gold": [
+   [
+    "Persuasion and Attitude Change (1).pdf",
+    16
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Why do people donate more for one named sufferer than for large statistics?",
+  "gold": [
+   [
+    "Persuasion and Attitude Change (1).pdf",
+    22
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How could views about the LGBTQ community be shifted after the court ruling?",
+  "gold": [
+   [
+    "Persuasion and Attitude Change (1).pdf",
+    29
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How do people work out what they believe by watching what they did earlier?",
+  "gold": [
+   [
+    "Persuasion and Attitude Change (1).pdf",
+    33
+   ],
+   [
+    "2025-Attitudes-Revised-2 (1).pdf",
+    27
+   ],
+   [
+    "2025-Attitudes-Revised-2 (1).pdf",
+    28
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Were people more likely to guard a stranger's bag after first failing to give directions?",
+  "gold": [
+   [
+    "Persuasion and Attitude Change (1).pdf",
+    36
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "What three components make up an attitude?",
+  "gold": [
+   [
+    "2025-Attitudes-Revised-2 (1).pdf",
+    5
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Can you pick up an opinion without ever being aware you are learning it?",
+  "gold": [
+   [
+    "2025-Attitudes-Revised-2 (1).pdf",
+    14
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How does pairing a product with happy music create a liking for it?",
+  "gold": [
+   [
+    "2025-Attitudes-Revised-2 (1).pdf",
+    20
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "Which function of attitudes is about gaining rewards and avoiding punishment?",
+  "gold": [
+   [
+    "2025-Attitudes-Revised-2 (1).pdf",
+    33
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How do attitudes shield a person from unpleasant truths about themselves?",
+  "gold": [
+   [
+    "2025-Attitudes-Revised-2 (1).pdf",
+    38
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Why do general opinions predict actual behaviour so poorly?",
+  "gold": [
+   [
+    "2025-Attitudes-Revised-2 (1).pdf",
+    51
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "What makes some attitudes come to mind faster and guide action more?",
+  "gold": [
+   [
+    "2025-Attitudes-Revised-2 (1).pdf",
+    56
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "What uncomfortable state arises when your actions contradict your beliefs?",
+  "gold": [
+   [
+    "2025-Attitudes-Revised-2 (1).pdf",
+    62
+   ],
+   [
+    "2025-Attitudes-Revised-2 (1).pdf",
+    63
+   ],
+   [
+    "Persuasion and Attitude Change (1).pdf",
+    30
+   ],
+   [
+    "Persuasion and Attitude Change (1).pdf",
+    37
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Who proposed that ordinary people behave like amateur scientists when explaining actions?",
+  "gold": [
+   [
+    "Social_Attribution_Revised_2026.pdf",
+    5
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How do unhappy couples explain each other's good and bad acts?",
+  "gold": [
+   [
+    "Social_Attribution_Revised_2026.pdf",
+    9
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Why do some people blame a survivor for what was done to them?",
+  "gold": [
+   [
+    "Social_Attribution_Revised_2026.pdf",
+    13
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "What can we learn by comparing the option someone picked with the ones they turned down?",
+  "gold": [
+   [
+    "Social_Attribution_Revised_2026.pdf",
+    18
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "What are the weaknesses of the theory that we infer traits from intentional acts?",
+  "gold": [
+   [
+    "Social_Attribution_Revised_2026.pdf",
+    22
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "If a manager shouts at only one employee, what kind of explanation do we give?",
+  "gold": [
+   [
+    "Social_Attribution_Revised_2026.pdf",
+    27
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Which combination of consensus, distinctiveness and consistency points to the person as the cause?",
+  "gold": [
+   [
+    "Social_Attribution_Revised_2026.pdf",
+    31
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "Why do we give less credit to a motive when another explanation is also available?",
+  "gold": [
+   [
+    "Social_Attribution_Revised_2026.pdf",
+    35
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Why do we assume most others agree with us?",
+  "gold": [
+   [
+    "Social_Attribution_Revised_2026.pdf",
+    41
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How did seating position change which speaker was judged most influential?",
+  "gold": [
+   [
+    "Social_Attribution_Revised_2026.pdf",
+    46
+   ],
+   [
+    "Social_Attribution_Revised_2026.pdf",
+    47
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How can a person have several selves and still feel like one consistent person?",
+  "gold": [
+   [
+    "2026-Teaching-Self and Social World-Final.pdf",
+    10
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "What is the difference between automatic and deliberate self evaluation?",
+  "gold": [
+   [
+    "2026-Teaching-Self and Social World-Final.pdf",
+    16
+   ],
+   [
+    "2026-Teaching-Self and Social World-Final.pdf",
+    15
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "In which situations are people realistic about themselves instead of flattering themselves?",
+  "gold": [
+   [
+    "2026-Teaching-Self and Social World-Final.pdf",
+    20
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "What effects does affirming your values have on stress?",
+  "gold": [
+   [
+    "2026-Teaching-Self and Social World-Final.pdf",
+    25
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Which theory links gaps between who we are and who we should be to different emotions?",
+  "gold": [
+   [
+    "2026-Teaching-Self and Social World-Final.pdf",
+    31
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Which motivational system is concerned with hopes and achieving gains?",
+  "gold": [
+   [
+    "2026-Teaching-Self and Social World-Final.pdf",
+    35
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "What tactic is being used when someone tries to make others feel sorry for them?",
+  "gold": [
+   [
+    "2026-Teaching-Self and Social World-Final.pdf",
+    41
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How is proxy attendance caught in this course?",
+  "gold": [
+   [
+    "1M- Introduction.pdf",
+    5
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "What conduct is expected from students regarding deadlines and phone calls?",
+  "gold": [
+   [
+    "1M- Introduction.pdf",
+    9
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "What explanation was offered for the abuse committed by soldiers at the prison?",
+  "gold": [
+   [
+    "1M- Introduction.pdf",
+    15
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "What is the tendency to overlook how much circumstances drive what people do?",
+  "gold": [
+   [
+    "1M- Introduction.pdf",
+    21
+   ],
+   [
+    "Social_Attribution_Revised_2026.pdf",
+    10
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "What small trigger can turn a vague intention into an actual plan?",
+  "gold": [
+   [
+    "1M- Introduction.pdf",
+    25
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "What holds members of a group together?",
+  "gold": [
+   [
+    "People_in_Groups_final.pdf",
+    6
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "What are the stages a person passes through while belonging to a group?",
+  "gold": [
+   [
+    "People_in_Groups_final.pdf",
+    13
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Why does an audience help an expert but hurt a beginner?",
+  "gold": [
+   [
+    "People_in_Groups_final.pdf",
+    21
+   ],
+   [
+    "People_in_Groups_final.pdf",
+    14
+   ],
+   [
+    "People_in_Groups_final.pdf",
+    18
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "Why does a team often produce less than the sum of its members' abilities?",
+  "gold": [
+   [
+    "People_in_Groups_final.pdf",
+    29
+   ],
+   [
+    "People_in_Groups_final.pdf",
+    27
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "When do people stop slacking off in shared tasks?",
+  "gold": [
+   [
+    "People_in_Groups_final.pdf",
+    36
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Why do like minded people become more extreme after discussing an issue?",
+  "gold": [
+   [
+    "People_in_Groups_final.pdf",
+    45
+   ],
+   [
+    "People_in_Groups_final.pdf",
+    44
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "Which experiment used an illusion of a moving light to study how norms form?",
+  "gold": [
+   [
+    "People_in_Groups_final.pdf",
+    53
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "In what ways are the line judging conformity studies limited?",
+  "gold": [
+   [
+    "People_in_Groups_final.pdf",
+    60
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How much did conformity drop as group pressure was reduced in the graph?",
+  "gold": [
+   [
+    "People_in_Groups_final.pdf",
+    67
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "Do men and women still differ in conformity once topic familiarity is accounted for?",
+  "gold": [
+   [
+    "People_in_Groups_final.pdf",
+    74
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "What doubts have researchers raised about the electric shock experiments?",
+  "gold": [
+   [
+    "People_in_Groups_final.pdf",
+    84
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "What was wrong with the design of the mock prison experiment?",
+  "gold": [
+   [
+    "People_in_Groups_final.pdf",
+    93
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How does being anonymous affect behaviour according to the social identity account?",
+  "gold": [
+   [
+    "People_in_Groups_final.pdf",
+    100
+   ],
+   [
+    "People_in_Groups_final.pdf",
+    99
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Why is a small group that never wavers able to change the majority?",
+  "gold": [
+   [
+    "People_in_Groups_final.pdf",
+    108
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How can a lone dissenter protect a team from bad decisions?",
+  "gold": [
+   [
+    "People_in_Groups_final.pdf",
+    115
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How does the space of a painting differ from ordinary physical space?",
+  "gold": [
+   [
+    "Visual_Culture_Post_Midsem_Only.pdf",
+    1
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Why is the handle of a vase special according to Simmel?",
+  "gold": [
+   [
+    "Visual_Culture_Post_Midsem_Only.pdf",
+    2
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "When does a handle fail to connect the artwork with practical use?",
+  "gold": [
+   [
+    "Visual_Culture_Post_Midsem_Only.pdf",
+    3
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "Are worries about touchscreens really a new phenomenon?",
+  "gold": [
+   [
+    "Visual_Culture_Post_Midsem_Only.pdf",
+    4
+   ],
+   [
+    "Visual_Culture_Post_Midsem_Only.pdf",
+    5
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "What does a flat screen do to the link between hand and device?",
+  "gold": [
+   [
+    "Visual_Culture_Post_Midsem_Only.pdf",
+    6
+   ],
+   [
+    "Visual_Culture_Post_Midsem_Only.pdf",
+    5
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "What do casinos and habitual machine players each want?",
+  "gold": [
+   [
+    "Visual_Culture_Post_Midsem_Only.pdf",
+    7
+   ],
+   [
+    "Visual_Culture_Post_Midsem_Only.pdf",
+    8
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "What is the trance like state that gamblers describe?",
+  "gold": [
+   [
+    "Visual_Culture_Post_Midsem_Only.pdf",
+    8
+   ],
+   [
+    "Visual_Culture_Post_Midsem_Only.pdf",
+    7
+   ],
+   [
+    "Visual_Culture_Post_Midsem_Only.pdf",
+    9
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How do digital machines differ from industrial ones in matching a worker's rhythm?",
+  "gold": [
+   [
+    "Visual_Culture_Post_Midsem_Only.pdf",
+    9
+   ]
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Which earlier idea about nations does the study of radio users in Indonesia extend?",
+  "gold": [
+   [
+    "Visual_Culture_Post_Midsem_Only.pdf",
+    10
+   ]
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How is the price of a call option calculated with the Black-Scholes model?",
+  "gold": [],
+  "split": "dev"
+ },
+ {
+  "question": "What is the beta coefficient of a stock and how is it estimated?",
+  "gold": [],
+  "split": "test"
+ },
+ {
+  "question": "Explain the dividend discount model for valuing shares.",
+  "gold": [],
+  "split": "dev"
+ },
+ {
+  "question": "What are the levels in Maslow's hierarchy of needs?",
+  "gold": [],
+  "split": "test"
+ },
+ {
+  "question": "Name the Big Five personality traits.",
+  "gold": [],
+  "split": "dev"
+ },
+ {
+  "question": "What is Stockholm syndrome?",
+  "gold": [],
+  "split": "test"
+ },
+ {
+  "question": "How much information can working memory hold at once?",
+  "gold": [],
+  "split": "dev"
+ },
+ {
+  "question": "What are Piaget's stages of cognitive development?",
+  "gold": [],
+  "split": "test"
+ },
+ {
+  "question": "How is the cash conversion cycle measured?",
+  "gold": [],
+  "split": "dev"
+ },
+ {
+  "question": "Why does inflation reduce purchasing power?",
+  "gold": [],
+  "split": "test"
+ },
+ {
+  "question": "How do exchange rates affect importers?",
+  "gold": [],
+  "split": "dev"
+ },
+ {
+  "question": "What shifts a supply curve to the right?",
+  "gold": [],
+  "split": "test"
+ },
+ {
+  "question": "Why are bystanders less likely to help in an emergency?",
+  "gold": [],
+  "split": "dev"
+ },
+ {
+  "question": "What did Bowlby say about attachment in infants?",
+  "gold": [],
+  "split": "test"
+ },
+ {
+  "question": "What is the prisoner's dilemma?",
+  "gold": [],
+  "split": "dev"
+ },
+ {
+  "question": "How does the capital asset pricing model set an expected return?",
+  "gold": [],
+  "split": "test"
+ },
+ {
+  "question": "What are Herzberg's hygiene factors?",
+  "gold": [],
+  "split": "dev"
+ },
+ {
+  "question": "What role does dopamine play in motivation?",
+  "gold": [],
+  "split": "test"
+ },
+ {
+  "question": "How is a government bond valued when interest rates rise?",
+  "gold": [],
+  "split": "dev"
+ },
+ {
+  "question": "What is Vygotsky's zone of proximal development?",
+  "gold": [],
+  "split": "test"
+ },
+ {
+  "question": "How do plants make food from sunlight?",
+  "gold": [],
+  "split": "dev"
+ },
+ {
+  "question": "What happens during mitosis?",
+  "gold": [],
+  "split": "test"
+ },
+ {
+  "question": "What conditions cause a deadlock in an operating system?",
+  "gold": [],
+  "split": "dev"
+ },
+ {
+  "question": "How does a neural network learn using backpropagation?",
+  "gold": [],
+  "split": "test"
+ },
+ {
+  "question": "Who won the last football world cup?",
+  "gold": [],
+  "split": "dev"
+ },
+ {
+  "question": "How do I reverse a linked list?",
+  "gold": [],
+  "split": "test"
+ },
+ {
+  "question": "What is the boiling point of ethanol?",
+  "gold": [],
+  "split": "dev"
+ },
+ {
+  "question": "How does a vaccine train the immune system?",
+  "gold": [],
+  "split": "test"
+ },
+ {
+  "question": "Explain the TCP three way handshake.",
+  "gold": [],
+  "split": "dev"
+ },
+ {
+  "question": "What caused the fall of the Roman Empire?",
+  "gold": [],
+  "split": "test"
+ },
+ {
+  "question": "How do I bake a sourdough loaf?",
+  "gold": [],
+  "split": "dev"
+ },
+ {
+  "question": "What is the speed of light in a vacuum?",
+  "gold": [],
+  "split": "test"
+ },
+ {
+  "question": "How does a jet engine produce thrust?",
+  "gold": [],
+  "split": "dev"
+ },
+ {
+  "question": "What is a binary search tree?",
+  "gold": [],
+  "split": "test"
+ },
+ {
+  "question": "Which planet has the most moons?",
+  "gold": [],
+  "split": "dev"
+ },
+ {
+  "question": "How do interest rate swaps work?",
+  "gold": [],
+  "split": "test"
+ },
+ {
+  "question": "What is the Fibonacci sequence?",
+  "gold": [],
+  "split": "dev"
+ },
+ {
+  "question": "How does DNS resolve a domain name?",
+  "gold": [],
+  "split": "test"
+ },
+ {
+  "question": "What are the symptoms of vitamin D deficiency?",
+  "gold": [],
+  "split": "dev"
+ },
+ {
+  "question": "How is a country's GDP calculated?",
+  "gold": [],
+  "split": "test"
+ }
+]
